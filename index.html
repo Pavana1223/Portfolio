@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavana K - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-pink-200 via-purple-200 to-blue-200 text-gray-800 font-sans">
+
+  <!-- HEADER -->
+  <header class="bg-gradient-to-r from-purple-600 via-pink-500 to-red-500 text-white shadow-lg">
+    <div class="container mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center">
+      <h1 class="text-3xl font-extrabold tracking-wide">Pavana K</h1>
+      <nav class="space-x-4 mt-3 md:mt-0">
+        <a href="#about" class="hover:text-yellow-300 transition">About</a>
+        <a href="#skills" class="hover:text-yellow-300 transition">Skills</a>
+        <a href="#education" class="hover:text-yellow-300 transition">Education</a>
+        <a href="#projects" class="hover:text-yellow-300 transition">Projects</a>
+        <a href="#certifications" class="hover:text-yellow-300 transition">Certifications</a>
+        <a href="#contact" class="hover:text-yellow-300 transition">Contact</a>
+        <a href="c:\Users\pavan\Downloads\RenderCV_EngineeringResumes_Theme__1_ (5).pdf" download class="bg-yellow-400 text-gray-900 px-4 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+          📄 Download Resume
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="text-center py-12" data-aos="fade-up">
+    <img src="c:\Users\pavan\Downloads\Pavana_K.jpeg" alt="Pavana K" class="mx-auto w-40 h-40 rounded-full border-4 border-white shadow-lg">
+    <h2 class="text-4xl font-bold mt-4">Pavana K</h2>
+    <p class="text-lg text-gray-700">Aspiring Software Engineer | Web Developer | Problem Solver</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container mx-auto px-6 py-12" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-4 border-b-4 border-yellow-400 inline-block">About Me</h2>
+    <p class="text-lg leading-relaxed">
+      I am an enthusiastic developer passionate about creating impactful web applications. 
+      Skilled in HTML, CSS, JavaScript, and modern frameworks like React & Next.js, I strive to deliver solutions that combine aesthetic design with robust functionality. 
+      I have completed multiple projects ranging from AI-based interfaces to database-driven management systems, with a focus on measurable performance improvements.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="container mx-auto px-6 py-12 bg-white bg-opacity-80 rounded-lg shadow-lg" data-aos="fade-right">
+    <h2 class="text-3xl font-bold mb-4 border-b-4 border-yellow-400 inline-block">Skills</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div>
+        <h3 class="font-semibold text-lg">Programming</h3>
+        <p>Python, Java, C</p>
+      </div>
+      <div>
+        <h3 class="font-semibold text-lg">Web Development</h3>
+        <p>HTML, CSS, JavaScript, React, Next.js, Tailwind CSS</p>
+      </div>
+      <div>
+        <h3 class="font-semibold text-lg">Databases</h3>
+        <p>MySQL, MongoDB</p>
+      </div>
+      <div>
+        <h3 class="font-semibold text-lg">Tools</h3>
+        <p>Git, Power BI, VS Code</p>
+      </div>
+      <div>
+        <h3 class="font-semibold text-lg">Specializations</h3>
+        <p>UI/UX, Data Analysis, Embedded Systems</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="container mx-auto px-6 py-12" data-aos="fade-left">
+    <h2 class="text-3xl font-bold mb-4 border-b-4 border-yellow-400 inline-block">Education</h2>
+    <table class="table-auto w-full bg-white bg-opacity-80 rounded-lg shadow-lg">
+      <thead>
+        <tr class="bg-gradient-to-r from-purple-500 to-pink-500 text-white">
+          <th class="px-4 py-2">Institution</th>
+          <th class="px-4 py-2">Degree / Board</th>
+          <th class="px-4 py-2">% / CGPA</th>
+          <th class="px-4 py-2">Year</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="border px-4 py-2">SVIT, Rajanakunte (VTU)</td>
+          <td class="border px-4 py-2">B.E. in Information Science</td>
+          <td class="border px-4 py-2">9.15 / 10</td>
+          <td class="border px-4 py-2">2026*</td>
+        </tr>
+        <tr>
+          <td class="border px-4 py-2">Shree Vani PU College</td>
+          <td class="border px-4 py-2">Pre-University (KSEAB)</td>
+          <td class="border px-4 py-2">92.8%</td>
+          <td class="border px-4 py-2">2022</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="container mx-auto px-6 py-12" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-4 border-b-4 border-yellow-400 inline-block">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-gradient-to-r from-pink-300 via-purple-300 to-blue-300 p-4 rounded-lg shadow hover:shadow-xl transition transform hover:-translate-y-1" data-aos="zoom-in">
+        <h3 class="text-xl font-semibold">Laser Home Security System</h3>
+        <p>Designed and implemented a laser-based intrusion detection system achieving 95% accuracy in over 100 test runs, reducing false alarms by 30% through sensor calibration and noise filtering.</p>
+      </div>
+      <div class="bg-gradient-to-r from-green-300 via-yellow-200 to-pink-200 p-4 rounded-lg shadow hover:shadow-xl transition transform hover:-translate-y-1" data-aos="zoom-in">
+        <h3 class="text-xl font-semibold">Gesture-Controlled Volume & Brightness</h3>
+        <p>Developed a gesture-recognition interface achieving 92% detection accuracy in 200+ trials, cutting average adjustment time by 40% compared to manual methods.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="container mx-auto px-6 py-12 bg-white bg-opacity-80 rounded-lg shadow-lg" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-4 border-b-4 border-yellow-400 inline-block">Certifications & Achievements</h2>
+    <ul class="list-disc pl-6">
+      <li>Introduction to Modern AI – Cisco Networking Academy</li>
+      <li>Building Interactive Websites with Next.js – Udemy</li>
+      <li>Professional Diploma in Software Testing – Udemy</li>
+      <li>Top 5% rank in first-year university results</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="container mx-auto px-6 py-12" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-4 border-b-4 border-yellow-400 inline-block">Contact</h2>
+    <form id="contactForm" class="bg-white bg-opacity-80 p-6 rounded-lg shadow-lg">
+      <input type="text" id="name" placeholder="Your Name" class="w-full p-3 border rounded mb-4" required>
+      <input type="email" id="email" placeholder="Your Email" class="w-full p-3 border rounded mb-4" required>
+      <textarea id="message" placeholder="Your Message" class="w-full p-3 border rounded mb-4" required></textarea>
+      <button type="submit" class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded hover:from-pink-500 hover:to-purple-500 transition">Send</button>
+      <p id="formMessage" class="mt-4 text-green-600"></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gradient-to-r from-purple-600 via-pink-500 to-red-500 text-white text-center py-4">
+    &copy; 2025 Pavana K. All Rights Reserved.
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("formMessage").textContent = "✅ Thank you! Your message has been sent.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
